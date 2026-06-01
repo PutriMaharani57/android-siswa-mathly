@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scrollMateri"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#DCEEFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp"
+        android:background="#DCEEFF">
+
+        <!-- ================= MENU ATAS ================= -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#DCEEFF"
+            android:padding="12dp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnPerkalianPecahan"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Perkalian Bilangan Pecahan"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:background="@drawable/bg_button_mathly"
+                android:backgroundTint="@null"
+                app:backgroundTint="@null" />
+
+            <!-- Materi Perkalian akan muncul di bawah tombol ini setelah tombol diklik -->
+            <LinearLayout
+                android:id="@+id/sectionPerkalianPecahan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Materi Perkalian Bilangan Pecahan"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#1565C0" />
+
+                <appmathly.quiz.ZoomImageView
+                    android:id="@+id/imgPerkalian1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:background="#FFFFFF"
+                    android:contentDescription="Soal Perkalian 1" />
+
+                <appmathly.quiz.ZoomImageView
+                    android:id="@+id/imgPerkalian2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:background="#FFFFFF"
+                    android:contentDescription="Soal Perkalian 2" />
+
+                <ImageButton
+                    android:id="@+id/btnAudioPerkalianPecahan"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="12dp"
+                    android:backgroundTint="#1565C0"
+                    android:padding="8dp"
+                    android:src="@android:drawable/ic_btn_speak_now"
+                    android:tint="#FFFFFF"
+                    android:contentDescription="Audio Perkalian Pecahan" />
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnPembagianPecahan"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:text="Pembagian Bilangan Pecahan"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:background="@drawable/bg_button_mathly"
+                android:backgroundTint="@null"
+                app:backgroundTint="@null" />
+
+            <!-- Materi Pembagian akan muncul di bawah tombol ini setelah tombol diklik -->
+            <LinearLayout
+                android:id="@+id/sectionPembagianPecahan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Materi Pembagian Bilangan Pecahan"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#1565C0" />
+
+                <appmathly.quiz.ZoomImageView
+                    android:id="@+id/imgPembagian1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:background="#FFFFFF"
+                    android:contentDescription="Soal Pembagian 1" />
+
+                <appmathly.quiz.ZoomImageView
+                    android:id="@+id/imgPembagian2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="fitCenter"
+                    android:background="#FFFFFF"
+                    android:contentDescription="Soal Pembagian 2" />
+
+                <ImageButton
+                    android:id="@+id/btnAudioPembagianPecahan"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="12dp"
+                    android:backgroundTint="#1565C0"
+                    android:padding="8dp"
+                    android:src="@android:drawable/ic_btn_speak_now"
+                    android:tint="#FFFFFF"
+                    android:contentDescription="Audio Pembagian Pecahan" />
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnKembaliMenu"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:text="← Kembali Ke Menu"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:background="@drawable/bg_button_mathly"
+                android:backgroundTint="@null"
+                app:backgroundTint="@null" />
+        </LinearLayout>
+
+        <!-- Halaman utama hanya menampilkan pengantar pembilang dan penyebut -->
+        <LinearLayout
+            android:id="@+id/sectionIntroPecahan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+</ScrollView>

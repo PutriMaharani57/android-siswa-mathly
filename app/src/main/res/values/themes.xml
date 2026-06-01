@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.MATHLY" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Warna utama aplikasi -->
+        <item name="colorPrimary">#42A5F5</item>
+        <item name="colorPrimaryContainer">#DDEAF6</item>
+        <item name="colorSurface">#DDEAF6</item>
+
+        <!-- Warna status bar atas -->
+        <item name="android:statusBarColor">#DDEAF6</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Warna navigation bar bawah -->
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+
+    </style>
+
+    <style name="Theme.MATHLY" parent="Base.Theme.MATHLY" />
+
+</resources>

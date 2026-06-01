@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EAF4FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/bg_intro_header_quiz"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Matematika · Kelas 5"
+                android:textColor="#DCEEFF"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="QUIZ MATHLY"
+                android:textColor="#FFFFFF"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="Bank Soal Perkalian Pecahan dan Pembagian Pecahan"
+                android:textColor="#DCEEFF"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvInfoUnlock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/bg_intro_card_quiz"
+            android:lineSpacingExtra="4dp"
+            android:padding="16dp"
+            android:text="Panduan Quiz Mathly
+Untuk membuka level berikutnya, kamu harus mencapai KKM 71. Target kelulusannya seperti ini:
+• 10 soal: minimal benar 8.
+• 5 soal: minimal benar 4.
+
+Tingkat bantuan saat mengerjakan:
+Mudah : ada pembahasan lengkap.
+Sedang : hanya ada petunjuk singkat.
+Sulit : tanpa petunjuk.
+
+Alur membuka level:
+1. Perkalian Sedang terbuka setelah Perkalian Mudah lulus.
+2. Perkalian Sulit terbuka setelah Perkalian Sedang lulus.
+3. Pembagian Mudah terbuka setelah Perkalian Mudah lulus.
+4. Pembagian Sedang terbuka setelah Pembagian Mudah dan Perkalian Sedang lulus.
+5. Pembagian Sulit terbuka setelah Pembagian Sedang dan Perkalian Sulit lulus."
+            android:textColor="#174A7C"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Perkalian Bilangan Pecahan"
+            android:textColor="#0B4F9C"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnPerkalianMudah"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_intro_button_mudah"
+            android:backgroundTint="@null"
+            android:text="Perkalian · Mudah\n10 soal"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="@null" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnPerkalianSedang"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_intro_button_sedang"
+            android:backgroundTint="@null"
+            android:text="Perkalian · Sedang 🔒\n10 soal"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="@null" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnPerkalianSulit"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_intro_button_sulit"
+            android:backgroundTint="@null"
+            android:text="Perkalian · Sulit 🔒\n5 soal"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="@null" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Pembagian Pecahan"
+            android:textColor="#0B4F9C"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnPembagianMudah"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_intro_button_mudah"
+            android:backgroundTint="@null"
+            android:text="Pembagian · Mudah 🔒\n10 soal"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="@null" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnPembagianSedang"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/bg_intro_button_sedang"
+            android:backgroundTint="@null"
+            android:text="Pembagian · Sedang 🔒\n10 soal"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="@null" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnPembagianSulit"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/bg_intro_button_sulit"
+            android:backgroundTint="@null"
+            android:text="Pembagian · Sulit 🔒\n5 soal"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="@null" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnKembaliMenu"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_intro_card_quiz"
+            android:backgroundTint="@null"
+            android:text="← Kembali ke Menu"
+            android:textAllCaps="false"
+            android:textColor="#0B4F9C"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:backgroundTint="@null" />
+
+    </LinearLayout>
+
+</ScrollView>
